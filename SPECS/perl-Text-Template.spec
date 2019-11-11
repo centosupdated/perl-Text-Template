@@ -1,6 +1,6 @@
 Name:           perl-Text-Template
 Version:        1.47
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        Expand template text with embedded Perl
 
 Group:          Development/Libraries
@@ -69,6 +69,9 @@ rm -rf $RPM_BUILD_ROOT
 
 
 %changelog
+* Fri Mar 29 2019 Jitka Plesnikova <jplesnik@redhat.com> - 1.47-2
+- Rebuild with enable hardening (bug #1636329)
+
 * Tue Feb 28 2017 Tom Callaway <spot@fedoraproject.org> - 1.47-1
 - update to 1.47
 
